@@ -5,7 +5,7 @@
 // Menu: Tools -> Find empty slots in modified assets...
 //
 // An empty entry in a list (Objects, Groups, Tracks, Clips, Kits, ...) is what crashed:
-//   - Lando/Teal'c hero VO  (SW02_VO_Logic_Hero)
+//   - Lando/ hero VO  (SW02_VO_Logic_Hero)
 //   - Tatooine Cargo        (Levels/MP/Tatooine_01/ModeC_Logic)
 // Vanilla assets sometimes contain empty entries on purpose, so the report only flags lists that have
 // MORE empty entries than the vanilla asset (marked NEW). Read-only: it never changes anything.
@@ -26,7 +26,7 @@ using FrostySdk.IO;
 using FrostySdk.Managers;
 
 [assembly: PluginDisplayName("Find Empty Slots")]
-[assembly: PluginAuthor("leean + Claude")]
+[assembly: PluginAuthor("me")]
 [assembly: PluginVersion("1.0.0.0")]
 [assembly: RegisterMenuExtension(typeof(FindEmptySlotsPlugin.FindEmptySlotsMenuExtension))]
 
