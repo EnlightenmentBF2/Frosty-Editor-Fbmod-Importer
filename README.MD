@@ -1,4 +1,4 @@
-FROSTY TOOLS WE MADE (Frosty Editor 1.0.6.3 unless noted) - build each .cs with your .bat (old C# compiler)
+FROSTY TOOLS (Frosty Editor 1.0.6.3 unless noted) - build each .cs with your .bat (old C# compiler)
 
 IN THIS FOLDER
 - RevertFolderPlugin.cs v1.2   Right-click a folder (or Tools menu): revert every modified asset in it to vanilla,
