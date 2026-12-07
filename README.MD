@@ -25,7 +25,5 @@ IN THIS FOLDER
 BUILD
 - build_plugins.bat - copy of your build script. It expects to run from the FrostyEditor folder, so build there.
 
-MODEL TOOLS (Frosty 1.0.5.9)
-- mesh\MeshTools_v09.cs (latest source)
 
 
