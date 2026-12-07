@@ -34,7 +34,7 @@ using Frosty.Core.Controls;
 using FrostySdk.Managers;
 
 [assembly: PluginDisplayName("Revert Folder to Vanilla")]
-[assembly: PluginAuthor("leean + Claude")]
+[assembly: PluginAuthor("me")]
 [assembly: PluginVersion("1.2.0.0")]
 [assembly: RegisterMenuExtension(typeof(RevertFolderPlugin.RevertFolderMenuExtension))]
 [assembly: RegisterDataExplorerContextMenu(typeof(RevertFolderPlugin.RevertFolderContextMenuExtension))]
