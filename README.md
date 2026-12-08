@@ -1,6 +1,6 @@
 # Fbmod Import Plugin for Frosty Editor 1.0.6.3
 
-Loads an `.fbmod` file straight into an open Frosty Editor project, so you can view, edit and re-export a mod as if it were your own project. The plugin also includes several read-only analysis tools and bundle helpers.
+Loads an `.fbmod` file straight into an open Frosty Editor project, so you can view, edit and re-export a mod. Please do not steal others work, use this tool as a learning aid. The plugin also includes several read-only analysis tools and bundle helpers.
 
 ---
 
